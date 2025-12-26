@@ -8,7 +8,7 @@ except OSError:
 
 setup(
     name="formtools-formprof",
-    version="0.1.0a0",
+    version="0.1.0",
     description="Profiler tool for FORM logs",
     long_description=long_description,
     long_description_content_type="text/markdown",
